@@ -9,7 +9,7 @@
     --nav-background   : white;
     --header-background: purple;
     --footer-background: rgb(9, 9, 94);
-    --lenear-gradiant: ;
+    --lenear-gradiant  : ;
 }
 
 body {
@@ -40,7 +40,7 @@ body {
     display        : block;
     width          : 60px;
     text-decoration: none;
-    align-self: center;
+    align-self     : center;
 }
 
 .logo h3 {
@@ -91,22 +91,56 @@ header {
 
 
 }
-#about{
-    h3{
-        color: brown;
+
+#about {
+    display     : inline-flex;
+    justify-self: space-between;
+    gap         : 5rem;
+
+
+
+
+    h3 {
+        color       : brown;
+        font-size   : 4dvh;
+        display     : flex;
+        justify-self: center;
+
     }
-    
+    /* h4 {
+        display: flex;
+        justify-self: center;
+    } */
+
+    img {
+        display     : flex;
+        align-items: center;
+        margin-top: 2dvh;
+        justify-self: flex-start;
+        background-color: #7436f3;
+        opacity: 100%;
+        border-radius: 4dvh;
+
+    }
+
+    p {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        align-items: center;
+        word-spacing: 0.5dvh;
+        display    : flex;
+        width      : 100dvh;
+        font-size  : 2.8dvh;
+        color: #5f5f5f;
+
+    }
+
+
 
 }
 
-#portfolio{
+#portfolio {}
 
-}
-
-#contact{
-
-
-}
+#contact {}
 
 
 footer {
