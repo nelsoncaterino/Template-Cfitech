@@ -20,8 +20,7 @@ body {
 .hamburger {
     position        : sticky;
     display         : flex;
-    justify-content: space-between;
-    gap: ;
+    justify-content: space-evenly;
     top             : 0;
     height          : 90px;
     width           : 100%;
