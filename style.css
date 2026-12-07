@@ -9,6 +9,7 @@
     --nav-background   : white;
     --header-background: purple;
     --footer-background: rgb(9, 9, 94);
+    --lenear-gradiant: ;
 }
 
 body {
@@ -90,6 +91,22 @@ header {
 
 
 }
+#about{
+    h3{
+        background-color: brown;
+    }
+
+}
+
+#portfolio{
+
+}
+
+#contact{
+
+
+}
+
 
 footer {
     background-color: var(--nav-background);
