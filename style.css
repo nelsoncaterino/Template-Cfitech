@@ -1,31 +1,71 @@
-*{
+* {
     padding: 0;
-    margin: 0;
+    margin : 0;
+}   
+:root{
+    --body-background: rgba(255, 182, 193, 0.664);
+    --nav-background: white;
+     --header-background: purple;
+     --footer-background: rgb(9, 9, 94);
 }
-body{
-    height: 100%;
-    width: 100%;
-    background-color: antiquewhite;
+body {
+    height          : 100%;
+    width           : 100%;
+    background-color: var(--body-background);
 }
-nav{
-background-color: white;
-padding: 0.8dvh;
-    ul{
-        .logo{
-        color: blue;
-        justify-self: left;
-    }
-        display: flex;
-        justify-self: end;
-        gap: 2rem;
-        text-decoration: none;
-        list-style: none;
-        margin: 2rem;
 
+nav {
+    background-color: white;
+    padding         : 0.8dvh;
+
+    ul {
+        .logo {
+            color       : blue;
+            justify-self: left;
         }
+
+        display        : flex;
+        justify-self   : end;
+        gap            : 2rem;
+        text-decoration: none;
+        list-style     : none;
+        margin         : 2rem;
+
+    }
+
+    a {
+        list-style     : none;
+        text-decoration: none;
+    }
+
+}
+
+header{
+    width: 100%;
+    height: 50dvh;
+    background-color: var(--header-background);
+
+
+    }
+
+footer {
+    background-color: var(--nav-background);
+    padding: 2rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    ul {
+        .copyrigt {
+            justify-self: start;
+        }
+
+        display        : flex;
+        justify-content: end;
+        list-style: none;
+        gap            : 2rem;
+        margin-inline  : 4rem;
         a{
-            list-style: none;
             text-decoration: none;
         }
-
+    }
 }
