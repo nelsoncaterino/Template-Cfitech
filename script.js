@@ -1,3 +1,7 @@
+// Dom & Event :
+
+/* Ceci est lecode  pour le menu Wooper(mobile) */
+
 function toggle(){
     const incone = document.querySelector('#toggle');
     const hamberger = document.querySelector('.hamburger');
@@ -10,3 +14,5 @@ function toggle(){
         hamberger.style.transform = "translateX(-100%)";
     }
 }
+/* Fin */
+// ceci n'est pas une refrence a BurgerKing tu es le King
